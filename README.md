@@ -1,16 +1,17 @@
-## Hi there 👋
+<p align="center">
+  I work on <strong>AI and machine learning projects</strong>, including retrieval-augmented generation and computer vision. I use <strong>PyTorch and TensorFlow</strong> and work with pretrained models from Hugging Face.
+</p>
 
-<!--
-**byildiz-dev/byildiz-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Tech Stack
 
-Here are some ideas to get you started:
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Applied AI** · RAG, computer vision, image segmentation  
+**Java Ecosystem** · Java, Spring  
+**Databases** · SQL, MySQL
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/byildiz7/) · [LeetCode](https://leetcode.com/u/berkayyz/)
